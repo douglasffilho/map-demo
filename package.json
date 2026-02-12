@@ -20,7 +20,7 @@
     "apk": "expo login && expo build:android -t apk"
   },
   "dependencies": {
-    "expo": "42.0.3",
+    "expo": "48.0.0",
     "expo-location": "12.1.2",
     "react": "17.0.2",
     "react-dom": "17.0.2",
